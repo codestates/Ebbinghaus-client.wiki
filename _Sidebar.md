@@ -8,11 +8,12 @@
 
 - Design 
   - [Requirements](https://github.com/codestates/Ebbinghaus-client/wiki/Requirements)     
-  - [Flow Chart](https://github.com/codestates/Ebbinghaus-client/wiki/Flow-Cahrt)
   - [Wireframe](https://github.com/codestates/Ebbinghaus-client/wiki/Wireframe)
+  - [UI Design](https://github.com/codestates/Ebbinghaus-client/wiki/UI-Design) 
+  - [Prototype](https://github.com/codestates/Ebbinghaus-client/wiki/Prototype)
+  - [Flow Chart](https://github.com/codestates/Ebbinghaus-client/wiki/Flow-Cahrt)
   - [DB schema](https://github.com/codestates/Ebbinghaus-client/wiki/DB-Schema)
   - [API](https://github.com/codestates/Ebbinghaus-client/wiki/API-Documents)
-  - [UI Design](https://github.com/codestates/Ebbinghaus-client/wiki/UI-Design) 
 
  
   
