@@ -12,6 +12,7 @@
   - [Wireframe](https://github.com/codestates/Ebbinghaus-client/wiki/Wireframe)
   - [DB schema](https://github.com/codestates/Ebbinghaus-client/wiki/DB-Schema)
   - [API](https://github.com/codestates/Ebbinghaus-client/wiki/API-Documents)
+  - [UI Design](https://github.com/codestates/Ebbinghaus-client/wiki/UI-Design) 
 
  
   
