@@ -2,7 +2,7 @@
 
 - Ebbinghaus Team 
 
-  - [Member](https://github.com/codestates/Ebbinghaus-client/wiki/%F0%9F%91%8A%F0%9F%8F%BC-Member)
+  - [Member](https://github.com/codestates/Ebbinghaus-client/wiki/%F0%9F%91%8A%F0%9F%8F%BC--Member)
   - [Team Rules](https://github.com/codestates/Ebbinghaus-client/wiki/%F0%9F%93%96-Team-Rules)
 
 
