@@ -3,7 +3,7 @@
 <br />
 
 <details>
-<summary>김지욱</summary>
+<summary>김종환</summary>
 
 <br />
 
@@ -30,7 +30,7 @@
 ---
 
 <details>
-<summary>황대성</summary>
+<summary>이삭</summary>
 
 <br />
 
