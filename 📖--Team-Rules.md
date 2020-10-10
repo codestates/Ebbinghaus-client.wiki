@@ -1,5 +1,3 @@
-📖 Team Rules page
-
 ## PR 형식
 * PR 제목은 한 작업에 대하여 함축적이도록 한다.
   * 예: `add component`, `add social-login`
