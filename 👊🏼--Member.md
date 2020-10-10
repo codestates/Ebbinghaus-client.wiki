@@ -1,5 +1,3 @@
-👊🏼 Member page
-
 <br />
 
 <details>
