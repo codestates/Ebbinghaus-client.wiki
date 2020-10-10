@@ -1,16 +1,9 @@
 👊🏼 Member page
 
-### 2020.09.25
-
 <br />
 
 <details>
 <summary>김지욱</summary>
-
-<details>
-<summary>Feedback</summary>
-
-</details>
 
 <br />
 
