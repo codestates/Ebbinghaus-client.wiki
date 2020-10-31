@@ -1,2 +1,6 @@
 ![fl](https://ifh.cc/g/W9TFSg.jpg)
 ![login](https://ifh.cc/g/GDPxro.png)
+![mineWord](https://ifh.cc/g/cF5ZZO.png)
+![priorityWord](https://ifh.cc/g/dMv5KV.png)
+![Test](https://ifh.cc/g/dfmQi1.png)
+![My Page](https://ifh.cc/g/WWnQJb.png)
