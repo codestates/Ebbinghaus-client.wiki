@@ -1,1 +1,1 @@
-DB Schema page
+![db](https://ifh.cc/g/ZrLJq6.jpg)
