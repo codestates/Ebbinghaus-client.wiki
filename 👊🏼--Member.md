@@ -12,7 +12,12 @@
 <details>
 <summary>김현인</summary>
 
+
 <br />
+1. 서버 라우터 구현
+2. 구글 스토어 배포
+3. 데이타 베이스 구현
+
 
 </details>
 
