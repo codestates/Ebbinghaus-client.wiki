@@ -1,7 +1,6 @@
-Bare minimum requirements
-하기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 구현 될 예정입니다:
+**Bare minimum **
+**하기 내용은 본 프로젝트의 최소 기능으로써 Demo Day 까지는 구현 될 예정입니다:**
 
-Bare minium
 1. 유저 로그인을 통해 유저 데이터 관리 (아이디 , 비밀번호), 소셜로그인 구현
 
 2. 영어(한글)이 나오고 그 뜻을 적는 주관식 TEST 구현
@@ -22,7 +21,7 @@ Bare minium
 9. 구글스토어에 배포
 
 
-advanced
+**advanced**
 1. 광고 배너 추가
 
 2. 영어단어 시험 비슷한 뜻을 가진 영어(한글) TEST 구현
@@ -44,7 +43,7 @@ advanced
 10. 객관식 문제 구현
 
 
-Nightmare
+**Nightmare**
 1. 시험 칠 때 그림이미지 나오게 추가
 
 2. 음성으로 테스트 구현
