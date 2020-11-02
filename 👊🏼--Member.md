@@ -5,6 +5,37 @@
 
 <br />
 
+**Position**: front_end<br />
+**Stack**
+<br />
+React, React Native(Expo), React Navigation, React Hooks  <br />
+
+**Contributions**
+ <br />
+__기본 구조__
+* NavigationContainer와 createStackNavigator를 사용하여 탭 - 스택 구조 구현 <br />
+* useEffect를 사용하여 상태 관리 <br />
+* createContext와 useMemo를 사용하여 props 관리 <br />
+* navigation.addListener()를 사용하여 스택간 이동시에도 fetch를 통한 리렌더링이 되도록 구현 <br />
+
+__단어 등록__
+* Flat List와 fetch를 사용하여 현재 사용자가 등록한 단어 리스트가 나오도록 구현 <br />
+* 단어 등록 페이지 진입 때와 단어 등록을 하고 난 후에 input창에 포커스가 가도록 구현 <br />
+* Flat List에 있는 단어들을 다중 선택하여 서버에 삭제 요청 할 수 있게 구현 <br />
+
+__테스트 진행__
+* 현재 사용자가 진행 중인 테스트의 진행 상황을 두 개의 View를 사용하여 Progress bar로 구현 <br />
+* 사용자가 입력한 정답을 서버로 보내 정답 유무 확인, 만약 오답일 시 정답을 알려주는 모달창이 나오도록 구현 <br />
+* 오늘 진행할 테스트가 없을 시 사용자가 테스트 단어를 등록하도록 유도 <br />
+
+__회원가입 유효성 검사__
+* 아이디 미입력 후 회원가입 시 아이디 입력 요구 <br />
+* 비밀번호와 비밀번호 확인이 서로 같은지 확인하고 다르면 경고 <br />
+
+__구글 소셜 로그인__
+* expo-google-app-auth의 logInAsync을 사용하여 구글 계정 정보와 토큰받기 <br />
+* 받은 정보를 포함하여 서버에 로그인 요청하기 <br />
+
 </details>
 
 ---
