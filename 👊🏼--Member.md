@@ -83,4 +83,24 @@ NODE js, MYSql, Sequelize, express, <br />
 
 <br />
 
+**Position**: back_end<br />
+**Stack**
+<br />
+NODE js, MYSql, Sequelize, express <br />,
+
+<br />
+1. **Signin / Signup 구현** <br />
+    - 라우팅 기능 구현 <br />
+    - 인증 미들웨어 적용 <br />
+    - jwt 토큰 생성 <br />
+    - API 구현 <br />
+
+2. 나만의 영단어 **초기** 컨트롤러 (나만의 영단어 리스트, 나만의 영단어 등록)구현 <br />
+
+3. **AWS 서버환경 설정** <br />
+    - ec2 서버 연결 <br />
+    - RDS데이터 베이스 구축 <br />
+    - Router53을 이용하여 백엔드서버 도메인 발급 <br />
+
+4. **Front-end** **Ul 적용 및 css 부분 구현**
 </details>
