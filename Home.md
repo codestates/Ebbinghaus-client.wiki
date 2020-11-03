@@ -1,6 +1,6 @@
 ## 📱 Ebbinghaus
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/37a58e56-d658-4328-a8a2-45c375e01420/1.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/37a58e56-d658-4328-a8a2-45c375e01420/1.png)
+![학습](https://ifh.cc/g/QW4WZM.png)
 
 ## 여러분들은 학습의 의미를 제대로 알고 있나요?
 
