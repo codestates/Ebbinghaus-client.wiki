@@ -74,6 +74,45 @@ NODE js, MYSql, Sequelize, express, <br />
 
 <br />
 
+**Position**: front_end<br />
+**Stack**
+<br />
+React, React Native(Expo), React Navigation, React Hooks  <br />
+
+**Contributions**
+ <br />
+__Team 공동 작업__
+* Software Requirement(SR) : 서비스 기획, 필요 기능 리스트 업, 와이어프레임, 디자인 <br />
+* 개발 환경 설정 : Expo 설치, ES Lint <br />
+
+__유저 인증 ( Front-end 공동 작업 )__
+* React Hooks를 사용하여 회원가입, 로그인, 로그아웃 기능 구현 <br />
+* AsyncStorage 에 Access Token을 관리하여 모바일적인 자동로그인 <br />
+
+__화면 간 이동 및 스택 구성 ( Front-end 공동 작업 )__
+* NavigationContainer 와 createStackNavigator 를 사용하여 Tab 및 Stack 구조 구현 <br />
+* Tabbar label 및 Icon 설정 <br />
+
+__단어 List__
+* 단어장 화면 랜더링시 서버에 필요 단어 요청 구현 ( TEST 등록 전 / 후 구분 ) <br />
+* 요청된 단어 Flat List를 활용하여 화면에 랜더링 구현 (Scroll 가능) <br />
+* Flat List에서 단어 선택 시 Background Color 변경 및 선택된 단어들을 배열에 저장 후 서버에 요청할 수 있도록 구현 <br />
+
+__TEST 등록 및 삭제__
+* 각 단어장에서 List의 여러 단어 선택 후 테스트 등록 요청 구현 <br />
+* 테스트 등록된 단어 List의 여러 단어 선택 후 테스트 삭제 및 단어 삭제 요청 구현 <br />
+
+__단어 TEST__
+* 서버 요청을 통해 오늘 TEST할 단어 List 받기 <br />
+* List를 순서대로 1번부터 나오게 하고 정답일 시 서버에 정답요청 및 다음 문제 이동, 오답일 시 정답 공개 후 다음 문제 이동 구현 <br />
+
+__MyPage ( 내 정보 )__
+* 현재 유저의 ID 및 TEST 상황표 제공 <br />
+* → 오늘 TEST 할 단어 수, 현재 TEST 진행되고 있는 단어 수, TEST 끝난 단어 수 에 따른 요청 및 랜더링 구현 <br />
+
+__CSS 작업 목록__
+* 로그인 창, 회원가입 창, Main 창, 우선순위 및 나만의 단어장 창, 단어등록 창 <br />
+
 </details>
 
 ---
