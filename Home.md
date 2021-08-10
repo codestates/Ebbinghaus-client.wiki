@@ -1,6 +1,6 @@
 ## 📱 Ebbinghaus
 
-![학습](https://ifh.cc/g/QW4WZM.png)
+![스크린샷, 2020-11-02 18-13-10](https://user-images.githubusercontent.com/66255124/128835158-cf3b5256-d226-420a-a338-18f4d73d2104.png)
 
 ## 여러분들은 학습의 의미를 제대로 알고 있나요?
 
@@ -14,7 +14,7 @@
 
 이 망각 곡선에 따르면 무엇을 배운 이후 일주일 뒤면 약 80%를 잃는다고 합니다!!
 
-![망각곡선](https://ifh.cc/g/gSByCF.png)
+![스크린샷, 2020-11-02 18-14-33](https://user-images.githubusercontent.com/66255124/128835201-8400ccc4-2bf9-45e2-8b5c-7ccd7f8f4e7d.png)
 
 이런 기억의 감소를 극복하기 위한 방법으로 반복학습이 매우 중요합니다.
 
@@ -22,4 +22,4 @@
 
 영단어를 외우고 TEST를 치시면, 이후 주기에 맞게 이전에 외웠던 단어들을 다시 한번 TEST 할 수 있도록 도와드립니다.
 
-![망각의 극복](https://ifh.cc/g/6cOuXR.png)
+![스크린샷, 2020-11-02 18-14-43](https://user-images.githubusercontent.com/66255124/128835228-935716c3-9d0a-4a31-957e-6bc687147bc8.png)
