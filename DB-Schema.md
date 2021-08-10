@@ -1,1 +1,1 @@
-![db](https://ifh.cc/g/ZrLJq6.jpg)
+![DBDiagram](https://user-images.githubusercontent.com/66255124/128836142-999f7008-415a-4595-a78c-a47e4ec17fd0.png)
