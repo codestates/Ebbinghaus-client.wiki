@@ -1,4 +1,4 @@
-회원가입
+회원가입 <br/>
 ![1회원가입](https://user-images.githubusercontent.com/66255124/128837801-7b844d5a-6cb2-4977-9ab7-d9889e808351.gif)
 로그인
 ![2로그인](https://user-images.githubusercontent.com/66255124/128837809-08b3ee79-6d21-4204-aff9-cc9730965748.gif)
