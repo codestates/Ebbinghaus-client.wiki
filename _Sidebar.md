@@ -10,7 +10,7 @@
   - [Requirements](https://github.com/codestates/Ebbinghaus-client/wiki/Requirements)     
   - [Wireframe](https://github.com/codestates/Ebbinghaus-client/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/Ebbinghaus-client/wiki/UI-Design) 
-  - [Function Demonstration](https://github.com/codestates/Ebbinghaus-client/wiki/Function Demonstration)
+  - [Demonstration](https://github.com/codestates/Ebbinghaus-client/wiki/Demonstration)
   - [Prototype](https://github.com/codestates/Ebbinghaus-client/wiki/Prototype)
   - [Flow Chart](https://github.com/codestates/Ebbinghaus-client/wiki/Flow-Cahrt)
   - [DB schema](https://github.com/codestates/Ebbinghaus-client/wiki/DB-Schema)
