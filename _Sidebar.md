@@ -9,7 +9,6 @@
 - Design 
   - [Requirements](https://github.com/codestates/Ebbinghaus-client/wiki/Requirements)     
   - [Wireframe](https://github.com/codestates/Ebbinghaus-client/wiki/Wireframe)
-  - [UI Design](https://github.com/codestates/Ebbinghaus-client/wiki/UI-Design) 
   - [Prototype](https://github.com/codestates/Ebbinghaus-client/wiki/Prototype)
   - [Demonstration](https://github.com/codestates/Ebbinghaus-client/wiki/Demonstration)
   - [Flow Chart](https://github.com/codestates/Ebbinghaus-client/wiki/Flow-Cahrt)
