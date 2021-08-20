@@ -1,4 +1,3 @@
-![UX Flow](https://user-images.githubusercontent.com/66255124/128835721-9aa19db3-cccc-48d2-a750-5ec0fee72b50.png)
 ![로그인 Flow](https://user-images.githubusercontent.com/66255124/128835659-5e476849-dfd2-47fa-8784-ecc6fee0705d.png)
 ![mineWord Flow](https://user-images.githubusercontent.com/66255124/128835683-0a54bb18-1f32-4f13-907e-5122312f9b5f.png)
 ![priorityWord Flow](https://user-images.githubusercontent.com/66255124/128835690-357eb641-b974-417a-8588-f8701dc6bf88.png)
